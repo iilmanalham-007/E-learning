@@ -1,0 +1,8 @@
+Kredensial Login (3 Aktor - materi.models.User)
+   - Admin     : admin_01  |  password: admin
+   - Dosen     : dosen_01  |  password: dosen
+   - Mahasiswa : mhs_01    |  password: mhs
+
+Kredensial Django Admin akun superuser
+   - Username : ilman
+   - Password : ilman
